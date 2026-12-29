@@ -174,7 +174,7 @@ index 0000000..3122b71
 +
 +public enum SignInFailover {
 +    /// New identities offered on each of at most two servers.
-+    public static let identitiesPerServer = 20
++    public static let identitiesPerServer = 3
 +
 +    /// Serial number sent while a new identity is set up. Measured by Sidelight (docs/apple-changes.md) on
 +    /// 26 December 2026: Apple took 43 of 43 identities set up with it and 0 of 26 without (-29004).
@@ -303,8 +303,8 @@ index 53d3070..0f6ae8c 100644
          public static let service        = "iCloud"
          public static let headerVersion  = "1.0.1"
          public static let authApp        = "com.apple.gs.xcode.auth"
-+        public static let clientBundleID = "com.SideStore.SideStore"
-+        public static let clientAppName  = "SideStore"
++        public static let clientBundleID = "com.apple.dt.Xcode"
++        public static let clientAppName  = "Xcode"
          public static let userAgent      = "AuthKit/1 (Macintosh; OS X 26.6) (com.apple.dt.Xcode/26.0)"
      }
  
